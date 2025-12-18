@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CasaPremium</title>
+
+  <!-- Icons -->
+  <link href="https://unpkg.com/lucide-static/font/lucide.css" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="contact-info">
+        <a href="tel:+34123456789">
+          <i class="lucide lucide-phone"></i>
+          +54 345 625 6190
+        </a>
+        <a href="mailto:info@casapremium.com">
+          <i class="lucide lucide-mail"></i>
+          dalmolinnegociosinmobiliarios@gmail.com
+        </a>
+      </div>
+      <span class="schedule">
+        Horario: Lun - Vie 8:30 - 12:00 | 16:30 - 20:00 hs
+      </span>
+    </div>
+  </div>
+
+  <!-- Main Nav -->
+  <div class="main-nav">
+    <div class="container nav-content">
+      <!-- Logo -->
+      <a href="#inicio" class="logo">
+        <div class="logo-text">
+            <img src="dalmolinnew.png" alt="Logo">
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="menu desktop-menu">
+        <li><a href="#inicio">Inicio</a></li>
+
+        <li class="dropdown">
+          <button id="propertiesBtn">
+            Propiedades <i class="lucide lucide-chevron-down"></i>
+          </button>
+
+          <div class="dropdown-menu" id="propertiesMenu">
+            <a href="#propiedades">
+              <strong>Todas las Propiedades</strong>
+              <span>Ver catálogo completo</span>
+            </a>
+            <a href="#comprar">
+              <strong>Comprar</strong>
+              <span>Casas y apartamentos</span>
+            </a>
+            <a href="#alquilar">
+              <strong>Alquilar</strong>
+              <span>Propiedades en alquiler</span>
+            </a>
+            <a href="#nuevas">
+              <strong>Obra Nueva</strong>
+              <span>Proyectos en construcción</span>
+            </a>
+          </div>
+        </li>
+
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <button class="cta-btn desktop-only">
+        <i class="lucide lucide-phone"></i>
+        Contactar Ahora
+      </button>
+
+      <!-- Mobile Toggle -->
+      <button class="menu-toggle" id="menuToggle">
+        <i class="lucide lucide-menu"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#inicio">Inicio</a>
+      <a href="#propiedades">Propiedades</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+
+      <div class="mobile-contact">
+        <a href="tel:+34123456789">
+          <i class="lucide lucide-phone"></i> +34 123 456 789
+        </a>
+        <a href="mailto:info@casapremium.com">
+          <i class="lucide lucide-mail"></i> info@casapremium.com
+        </a>
+      </div>
+
+      <button class="cta-btn full">
+        <i class="lucide lucide-phone"></i>
+        Contactar Ahora
+      </button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+    <span class="hero-badge">+10 años de experiencia en el mercado</span>
+
+    <h1>Tu Hogar Ideal Te Está Esperando</h1>
+
+    <p>
+    Más de 5.000 propiedades exclusivas en las mejores ubicaciones.
+    Encontrá el hogar perfecto para vos y tu familia.
+    </p>
+
+    <div class="hero-stats">
+    <div>
+        <strong>5.000+</strong>
+        <span>Propiedades</span>
+    </div>
+    <div>
+        <strong>15.000+</strong>
+        <span>Clientes Satisfechos</span>
+    </div>
+    <div>
+        <strong>100%</strong>
+        <span>Garantía</span>
+    </div>
+    </div>
+
+    <!-- Buscador -->
+    <div class="search-box">
+    <div class="search-tabs">
+        <button class="active">Comprar</button>
+        <button>Alquilar</button>
+    </div>
+
+    <div class="search-form">
+        <input type="text" placeholder="Ciudad, barrio o código postal">
+        <select>
+        <option>Todos los tipos</option>
+        <option>Casa</option>
+        <option>Departamento</option>
+        <option>Local</option>
+        </select>
+        <select>
+        <option>Sin límite</option>
+        <option>Hasta $100.000</option>
+        <option>Hasta $200.000</option>
+        </select>
+    </div>
+
+    <button class="search-btn">Buscar Propiedades</button>
+    </div>
+</div>
+  <div class="hero-shape">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path
+        d="M0,64 C240,120 480,120 720,96 960,72 1200,40 1440,32 L1440,120 L0,120 Z"
+        fill="#ffffff"
+      />
+    </svg>
+  </div>
+</section>
+
+<section class="featured-properties">
+    <div class="container">
+        <h2>Propiedades Destacadas</h2>
+        <p class="subtitle">
+        Descubrí nuestra selección de propiedades premium cuidadosamente elegidas para vos.
+        </p>
+
+        <div class="properties-grid">
+        
+        <article class="property-card">
+            <div class="property-image">
+            <span class="badge">Destacado</span>
+            <img src="901488.jpg" alt="Casa moderna">
+            </div>
+            <div class="property-content">
+            <span class="location">Madrid, España</span>
+            <h3>Casa Moderna de Lujo</h3>
+
+            <ul class="features">
+                <li>4 hab</li>
+                <li>3 baños</li>
+                <li>320 m²</li>
+            </ul>
+
+            <div class="property-footer">
+                <strong class="price">€850.000</strong>
+                <a href="#">Ver detalles →</a>
+            </div>
+            </div>
+        </article>
+
+        <article class="property-card">
+            <div class="property-image">
+            <span class="badge new">Nuevo</span>
+            <img src="casa2.jpg" alt="Departamento">
+            </div>
+            <div class="property-content">
+            <span class="location">Barcelona, España</span>
+            <h3>Apartamento Elegante Centro</h3>
+
+            <ul class="features">
+                <li>2 hab</li>
+                <li>2 baños</li>
+                <li>95 m²</li>
+            </ul>
+
+            <div class="property-footer">
+                <strong class="price">€420.000</strong>
+                <a href="#">Ver detalles →</a>
+            </div>
+            </div>
+        </article>
+
+        <article class="property-card">
+            <div class="property-image">
+            <span class="badge premium">Premium</span>
+            <img src="depto.jpg" alt="Villa">
+            </div>
+            <div class="property-content">
+            <span class="location">Valencia, España</span>
+            <h3>Villa Contemporánea con Piscina</h3>
+
+            <ul class="features">
+                <li>5 hab</li>
+                <li>4 baños</li>
+                <li>450 m²</li>
+            </ul>
+
+            <div class="property-footer">
+                <strong class="price">€1.200.000</strong>
+                <a href="#">Ver detalles →</a>
+            </div>
+            </div>
+        </article>
+
+        <article class="property-card">
+            <div class="property-image">
+            <span class="badge">Destacado</span>
+            <img src="casa4.jpg" alt="Penthouse">
+            </div>
+            <div class="property-content">
+            <span class="location">Sevilla, España</span>
+            <h3>Penthouse con Vista Panorámica</h3>
+
+            <ul class="features">
+                <li>3 hab</li>
+                <li>2 baños</li>
+                <li>180 m²</li>
+            </ul>
+
+            <div class="property-footer">
+                <strong class="price">€680.000</strong>
+                <a href="#">Ver detalles →</a>
+            </div>
+            </div>
+        </article>
+
+        </div>
+
+        <div class="properties-cta">
+        <a href="#" class="btn-primary">Ver Todas las Propiedades →</a>
+        </div>
+    </div>
+</section>
+
+<section class="services">
+    <div class="container">
+        <h2>Nuestros Servicios</h2>
+        <p class="subtitle">
+        Ofrecemos soluciones completas para todas tus necesidades inmobiliarias.
+        </p>
+
+        <div class="services-grid">
+
+        <div class="service-item">
+            <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+            <h3>Compra y Venta</h3>
+            <p>
+            Te ayudamos a comprar o vender tu propiedad con el mejor precio del mercado.
+            </p>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h3>Ubicación Estratégica</h3>
+            <p>
+            Propiedades en las mejores zonas con acceso a servicios y transporte.
+            </p>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon"><i class="fa-regular fa-star"></i></div>
+            <h3>Propiedades Premium</h3>
+            <p>
+            Selección exclusiva de propiedades de alta calidad y lujo.
+            </p>
+        </div>
+
+        <div class="service-item">
+            <div class="service-icon"><i class="fa-solid fa-phone"></i></div>
+            <h3>Asesoría Personalizada</h3>
+            <p>
+            Expertos en bienes raíces disponibles para guiarte en cada paso.
+            </p>
+        </div>
+
+        </div>
+    </div>
+</section>
+  
+<section class="cta">
+    <div class="container">
+      <h2>¿Listo para Encontrar tu Próximo Hogar?</h2>
+      <p>
+        Nuestro equipo de expertos está aquí para ayudarte en cada paso del camino.
+      </p>
+  
+      <div class="cta-buttons">
+        <a href="#" class="btn-light">Empezar Ahora</a>
+        <a href="#" class="btn-outline">Contactar Agente</a>
+      </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="container footer-grid">
+  
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">🏠</span>
+          <span class="logo-text">CasaPremium</span>
+        </div>
+        <p>
+          Tu socio de confianza en la búsqueda de la propiedad perfecta.
+          Más de 10 años de experiencia en el mercado inmobiliario.
+        </p>
+      </div>
+  
+      <div class="footer-links">
+        <h4>Enlaces Rápidos</h4>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Propiedades</a></li>
+          <li><a href="#">Servicios</a></li>
+          <li><a href="#">Nosotros</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#">Compra de Propiedades</a></li>
+          <li><a href="#">Venta de Propiedades</a></li>
+          <li><a href="#">Alquiler</a></li>
+          <li><a href="#">Asesoría Inmobiliaria</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 +34 123 456 789</li>
+          <li>✉️ info@casapremium.com</li>
+          <li>📍 Av. Principal 123, Madrid, España</li>
+        </ul>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>© 2025 CasaPremium. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  
+  
+<script src="script.js"></script>
+</body>
+</html>
